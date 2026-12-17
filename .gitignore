@@ -1,0 +1,7 @@
+**/.env
+**/.env.example
+**/node_modules/
+nodes-donnees/data/ai-channels.json
+five-bot/data/
+eklm-protection/seen.json
+shared-ids.json
